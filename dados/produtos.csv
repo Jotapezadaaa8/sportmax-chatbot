@@ -1,0 +1,13 @@
+SKU,Produto,Categoria,Fornecedor,PrecoCompra,PrecoVenda,Estoque,Tamanhos,Cores
+SKU0001,Camisa Seleção Brasileira,Camisas,DryTex Brasil,139.9,259.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
+SKU0002,Camisa Seleção Argentina,Camisas,DryTex Brasil,139.9,259.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
+SKU0003,Camisa Flamengo,Clubes,Alpha Sports,120.0,229.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
+SKU0004,Camisa Palmeiras,Clubes,Alpha Sports,120.0,229.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
+SKU0005,Camisa Real Madrid,Clubes Internacionais,Alpha Sports,155.0,299.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
+SKU0006,Short Futebol,Shorts,MoveFit,39.9,89.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
+SKU0007,Short Running,Shorts,MoveFit,34.9,79.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
+SKU0008,Regata Dry Fit,Regatas,DryTex Brasil,28.0,69.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
+SKU0009,Tênis Running Pro,Calçados,Fast Shoes Brasil,210.0,399.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
+SKU0010,Chuteira Campo Elite,Calçados,Fast Shoes Brasil,245.0,449.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
+SKU0011,Boné Esportivo,Acessórios,Elite Sports Supply,22.0,59.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
+SKU0012,Mochila Esportiva,Acessórios,Elite Sports Supply,68.0,149.9,100,"PP,P,M,G,GG,XGG",Preto;Branco;Azul;Vermelho
